@@ -1,7 +1,4 @@
-<<<<<<< HEAD
+
 3 or three
 what is here?
-=======
-3 or three 
-4 or four
->>>>>>> staging
+
